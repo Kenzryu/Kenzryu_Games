@@ -152,6 +152,13 @@ name: "Distant Vows",
 
  },
  {
+ name: "Frenzy Chakra: Kunoichi Care",
+ date: "2026-11-30",
+ image: "images/Frenzy Chakra: Kunoichi Care/cover.webp",
+ url: "games/Frenzy Chakra: Kunoichi Care/index.html"
+
+ },
+ {
  name: "Glory of Holly",
  date: "2026-10-01",
  image: "images/Glory-of-Holly/cover.webp",
