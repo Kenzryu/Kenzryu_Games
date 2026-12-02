@@ -82,6 +82,13 @@ name: "Aunt’s Secret Desires",
 
  },
  {
+ name: "Brain Rot",
+ date: "2026-12-01",
+ image: "images/Brain-Rot/cover.webp",
+ url: "games/Brain-Rot/index.html"
+  
+ },
+ {
  name: "Christian Mother",
  date: "2026-11-28",
  image: "images/Christian-Mother/cover.webp",
@@ -244,7 +251,7 @@ name: "He’s Just a Friend",
  },
  {
  name: "Jujutsu Trainer",
- date: "2026-11-15",
+ date: "2026-12-01",
  image: "images/Jujutsu-Trainer/cover.webp",
  url: "games/Jujutsu-Trainer/index.html"
 
@@ -469,7 +476,7 @@ date: "2026-08-15",
  },
  {
  name: "Training Slayer",
- date: "2026-10-15",
+ date: "2026-12-01",
  image: "images/Training-Slayer/cover.webp",
  url: "games/Training-Slayer/index.html"
 
