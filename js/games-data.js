@@ -61,6 +61,14 @@ name: "Aunt’s Secret Desires",
 
  },
  {
+ name: "Ay Caramba!!",
+ date: "2026-12-05",
+ image: "images/Ay Caramba!!/cover.webp",
+ url: "games/Ay Caramba!!/index.html"
+
+
+ },
+ {
  name: "Backshot Survivors",
  date: "2026-10-22",
  image: "images/Backshot-Survivors/cover.webp",
@@ -97,7 +105,7 @@ name: "Aunt’s Secret Desires",
  },
  {
  name: "Cinderella's Glass Collar",
- date: "2026-10-22",
+ date: "2026-12-05",
  image: "images/Cinderella’s-Glass-Collar/cover.webp",
  url: "games/Cinderella’s Glass Collar/index.html"
  },
@@ -310,7 +318,7 @@ date: "2026-08-15",
  },
  {
  name: "Mile High Club",
- date: "2026-11-09",
+ date: "2026-12-05",
  image: "images/Mile-High-Club/cover.webp",
  url: "games/Mile-High-Club/index.html"
 
