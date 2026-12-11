@@ -446,6 +446,13 @@ date: "2026-08-15",
  image: "images/Shinobi-Lord/cover.webp",
  url: "games/Shinobi-Lord/index.html"
 
+  },
+ {
+ name: "Shinobi New Era",
+ date: "2026-12-11",
+ image: "images/Shinobi-New-Era/cover.webp",
+ url: "games/Shinobi-New-Era/index.html"
+
  },
  {
  name: "Sinful Valley",
