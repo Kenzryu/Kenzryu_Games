@@ -150,6 +150,13 @@ name: "Distant Vows",
  date: "2026-11-21",
  image: "images/Family-Mysteries/cover.webp",
  url: "games/Family-Mysteries/index.html"
+  
+  },
+ {
+ name: "Finding Mia",
+ date: "2026-12-12",
+ image: "images/Finding-Mia/cover.webp",
+ url: "games/Finding-Mia/index.html"
 
  },
  {
@@ -305,7 +312,7 @@ date: "2026-08-15",
  },
  {
  name: "Lustful Sin",
- date: "2026-10-10",
+ date: "2026-12-12",
  image: "images/lustful-sin/cover.webp",
  url: "games/lustful-sin/index.html"
  },
