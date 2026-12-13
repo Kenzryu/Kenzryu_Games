@@ -216,7 +216,7 @@ name: "He’s Just a Friend",
  },
  {
  name: "Hidden Files",
- date: "2026-11-07",
+ date: "2026-12-14",
  image: "images/Hidden-Files/cover.webp",
  url: "games/Hidden-Files/index.html"
 
@@ -259,7 +259,7 @@ name: "He’s Just a Friend",
  },
  {
  name: "Isekai Chan!",
- date: "2026-07-02",
+ date: "2026-12-14",
  image: "images/Isekai-Chan!/cover.webp",
  url: "games/Isekai-Chan!/index.html"
 
@@ -394,7 +394,7 @@ date: "2026-08-15",
  },
  {
  name: "Path of Desire",
- date: "2026-11-18",
+ date: "2026-12-14",
  image: "images/Path-of-Desire/cover.webp",
  url: "games/Path-of-Desire/index.html"
 
@@ -470,7 +470,7 @@ date: "2026-08-15",
  },
  {
  name: "Summertime Saga",
- date: "2026-10-20",
+ date: "2026-12-14",
  image: "images/Summertime-Saga/cover.webp",
  url: "games/Summertime-Saga/index.html"
 
