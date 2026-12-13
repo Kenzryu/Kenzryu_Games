@@ -259,14 +259,14 @@ name: "He’s Just a Friend",
  },
  {
  name: "Isekai Chan!",
- date: "2026-12-14",
+ date: "2026-07-02",
  image: "images/Isekai-Chan!/cover.webp",
  url: "games/Isekai-Chan!/index.html"
 
  },
  {
  name: "Jujutsu Trainer",
- date: "2026-12-01",
+ date: "2026-12-14",
  image: "images/Jujutsu-Trainer/cover.webp",
  url: "games/Jujutsu-Trainer/index.html"
 
