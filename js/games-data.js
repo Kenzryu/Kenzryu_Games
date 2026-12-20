@@ -227,6 +227,13 @@ name: "He’s Just a Friend",
  image: "images/Hokage's-Life-Remake/cover.webp",
  url: "games/Hokage's-Life-Remake/index.html"
   
+},
+ {
+ name: "Hotwife Tutorial",
+ date: "2026-12-20",
+ image: "images/Hotwife-Tutorial/cover.webp",
+ url: "games/Hotwife-Tutorial/index.html"
+  
  },
  {
  name: "House Chores",
@@ -318,7 +325,7 @@ date: "2026-08-15",
  },
  {
  name: "Lusty Buccaneers",
- date: "2026-11-27",
+ date: "2026-12-20",
  image: "images/Lusty-Buccaneers/cover.webp",
  url: "games/Lusty-Buccaneers/index.html"
   
@@ -357,6 +364,12 @@ date: "2026-08-15",
  image: "images/My-True-Desire/cover.webp",
  url: "games/My-True-Desire/index.html"
 
+ },
+ {
+ name: "Naruto: Kunoichi Trainer",
+ date: "2026-12-20",
+ image: "images/Naruto: Kunoichi Trainer/cover.webp",
+ url: "games/Naruto: Kunoichi Trainer/index.html"
  },
  {
  name: "Neuro Splice",
