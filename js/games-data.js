@@ -126,7 +126,7 @@ name: "Aunt’s Secret Desires",
  },
  {
  name: "Corrupting Joy: 365 Days",
- date: "2026-11-27",
+ date: "2026-12-25",
  image: "images/Corrupting Joy: 365 Days/cover.webp",
  url: "games/Corrupting Joy: 365 Days/index.html"
 
@@ -339,7 +339,7 @@ date: "2026-08-15",
  },
  {
  name: "My Life Among Yokai",
- date: "2026-11-13",
+ date: "2026-12-25",
  image: "images/My-Life-Among-Yokai/cover.webp",
  url: "games/My-Life-Among-Yokai/index.html"
 
@@ -448,7 +448,7 @@ date: "2026-08-15",
  },
  {
  name: "Secrets in Focus",
- date: "2026-08-01",
+ date: "2026-12-25",
  image: "images/Secrets-in-Focus/cover.webp",
  url: "games/Secrets-in-Focus/index.html"
 
